@@ -140,8 +140,6 @@ def create_github_repo(
             description=description,
             private=private,
             auto_init=False,
-            gitignore_template=None,
-            license_template=None,
         )
         log.info(f"Created repository: {repo.html_url}")
         return repo.clone_url.replace("https://", f"https://{token}@")
