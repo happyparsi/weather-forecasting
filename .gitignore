@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+weather_env/
+
+# Data (keep structure, ignore large files)
+data/raw/*.csv
+data/raw/*.parquet
+data/raw/*.nc
+data/raw/*.grib
+data/processed/*.csv
+data/processed/*.parquet
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Models (large binaries)
+models/*.pkl
+models/*.pt
+models/*.pth
+models/*.joblib
+models/*.cbm
+!models/.gitkeep
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Reports (generated)
+reports/figures/*.png
+reports/figures/*.svg
+reports/figures/*.html
+reports/Final_Report.html
+reports/Final_Report.pdf
+
+# Results (generated)
+results/*.json
+results/*.csv
+results/*.xlsx
+
+# Environment files
+.env
+*.env
+
+# Optuna
+optuna.db
+optuna_*.db
+
+# OS
+.DS_Store
+Desktop.ini
